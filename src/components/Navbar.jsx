@@ -5,9 +5,10 @@ const Nav = styled.nav`
   position: fixed;
   top: 0;
   width: 100%;
-  background: linear-gradient(90deg, #007bff, #0056b3);
+  background: #28a745;
   color: white;
   padding: 1rem 0;
+  z-index: 999;
 `;
 
 const NavLinks = styled.ul`
@@ -33,11 +34,14 @@ const Navbar = () => {
     <Nav>
       <Container>
         <div style={{ display: "flex", justifyContent: "space-between" }}>
-          <h2>Brand</h2>
+          <h2>Otálvaro</h2>
           <NavLinks>
-            <NavItem><a href="#">Inicio</a></NavItem>
-            <NavItem><a href="#">Projects</a></NavItem>
-            <NavItem><a href="#">Contacto</a></NavItem>
+            <NavItem><a href="../pages\home/HomeIntro.jsx">Inicio</a></NavItem>
+            <NavItem><a href="../pages\home/Expierence.jsx">Projectos</a></NavItem>
+            <NavItem><a href="../pages\home/ContactInfo.jsx">Contacto</a></NavItem>
+            <NavItem><a href="../pages\home/Education.jsx">Educación</a></NavItem>
+            <NavItem><a href="../pages\home/Skills.jsx">Habilidades</a></NavItem>
+            <NavItem><a href="../pages\home/Hobbies.jsx">Hobbies</a></NavItem>
           </NavLinks>
         </div>
       </Container>

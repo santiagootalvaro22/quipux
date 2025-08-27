@@ -33,9 +33,9 @@ const Footer = () => {
     <Foot>
       <Container>
         <Links>
-          <a href="#">Sobre mi</a>
-          <a href="#">Contáctame</a>
-          <a href="#">Proyectos</a>
+          <a href="../pages\home/HomeIntro.jsx">Sobre mi</a>
+          <a href="../pages\home/ContactInfo.jsx">Contáctame</a>
+          <a href="../pages\home/Expierence.jsx">Proyectos</a>
         </Links>
         <Social>
           <a href="#"><i className="icon ion-social-facebook" /></a>

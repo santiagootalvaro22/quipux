@@ -22,42 +22,39 @@ const Row = styled.div`
 
 const Education = () => {
   return (
-    <Section border>
+<>
+    <Section>
       <Container>
         <h2 style={{ textAlign: "center" }}>EDUCACIÓN</h2>
 
         <Item>
           <Row>
             <div>
-              <h3>Ingeniero Informático</h3>
-              <Badge>Politécnico Colombiano JIC</Badge>
+              <h3>Bachiller</h3>
+              <Badge>I.E Francisco Antonio Zea</Badge>
             </div>
-            <span>ago. 2022 - dic. 2025</span>
+            <span>2025</span>
           </Row>
           <p>
-            Estudiante destacado por mi disciplina, liderazgo y sentido de
-            pertenencia.
+            Me caractericé por ser un estudiante comprometido y responsable con mis obligaciones. 
           </p>
         </Item>
 
         <Item>
           <Row>
             <div>
-              <h3>Tecnología en sistematización de datos</h3>
-              <Badge>Politécnico Colombiano JIC</Badge>
+              <h3>Técnica en Desarrollo de software</h3>
+              <Badge>I.U Pascual Bravo</Badge>
             </div>
-            <span>mar. 2020 - jul. 2022</span>
+            <span>ene. 2024 - dic. 2025</span>
           </Row>
           <ul>
-            <li>Matrícula de honor en el semestre 2021-2</li>
-            <li>
-              Desarrollo de sistema IA para detectar ambulancias en cámaras de
-              fotodetección.
-            </li>
+            <li>Estudiante de la media técnica.</li>
           </ul>
         </Item>
       </Container>
     </Section>
+    </>
   );
 };
 
